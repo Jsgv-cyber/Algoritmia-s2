@@ -13,6 +13,9 @@ Algoritmia-s2/
 ├── Patitas/                   # Proyecto 3: Motor Clínico Patitas v1.0 (ver su propio README.md)
 │   └── ...
 └── README.md                  # Documentación general del repositorio
+├── lirbo-abierto-catalogo/                   
+
+
 
 ```
 
