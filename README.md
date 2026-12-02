@@ -1,6 +1,6 @@
 # 📚 Algoritmia — Semana 2 (`Algoritmia-s2`)
 
-Repositorio de ejercicios y proyectos prácticos desarrollados en **JavaScript (Node.js)**, enfocados en manipulación de arreglos y objetos, estructuras de datos (`Set`, `Map`, listas enlazadas, colas FIFO, pilas LIFO), recursividad, modularización y análisis de complejidad algorítmica (**Big O**).
+Repositorio de ejercicios y proyectos prácticos desarrollados en **JavaScript (Node.js)**, enfocados en manipulación de arreglos y objetos, estructuras de datos (`Set`, `Map`, listas enlazadas, colas FIFO, pilas LIFO), recursividad, modularización y análisis de complejidad algorítmica (**Big O**). Incluye una presentación pptx que explica las partes del código, sus funcionamientos y muestra escenarios limite de ejemplo.
 
 ## 🗂️ Estructura del repositorio
 
